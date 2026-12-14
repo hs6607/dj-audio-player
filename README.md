@@ -23,3 +23,9 @@ The repository includes the generated `JuceLibraryCode` sources. Audio assets an
 - C++
 - JUCE
 - Audio playback and processing APIs
+
+## Engineering notes
+
+- The application is split into focused components for decks, transport, playlists, EQ, hot cues, waveform rendering, and metering rather than putting all UI and audio logic in one class.
+- Audio processing is kept close to the playback pipeline so controls such as BPM detection, EQ, and VU metering can respond during playback.
+- Projucer is used to generate the platform-specific project files, while the repository keeps the JUCE module glue needed to reproduce the build.
