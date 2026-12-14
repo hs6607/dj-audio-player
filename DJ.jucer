@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<JUCERPROJECT id="u6jaXP" name="DJ" projectType="guiapp" useAppConfig="0" addUsingNamespaceToJuceHeader="0"
+              jucerFormatVersion="1">
+  <MAINGROUP id="ZJLcOD" name="DJ">
+    <GROUP id="{A26EC028-7A5C-9F74-AF6B-09C3B5532D66}" name="Source">
+      <FILE id="x9lBHr" name="VUMeter.cpp" compile="1" resource="0" file="Source/VUMeter.cpp"/>
+      <FILE id="PjWpWu" name="VUMeter.h" compile="0" resource="0" file="Source/VUMeter.h"/>
+      <FILE id="cgm3jC" name="WaveformDisplay.cpp" compile="1" resource="0"
+            file="Source/WaveformDisplay.cpp"/>
+      <FILE id="jBPr9O" name="WaveformDisplay.h" compile="0" resource="0"
+            file="Source/WaveformDisplay.h"/>
+      <FILE id="gnRT8e" name="Main.cpp" compile="1" resource="0" file="Source/Main.cpp"/>
+      <FILE id="n9qiXx" name="BPMDetector.h" compile="0" resource="0" file="Source/BPMDetector.h"/>
+      <FILE id="LAt5JE" name="CustomLookAndFeel.cpp" compile="1" resource="0"
+            file="Source/CustomLookAndFeel.cpp"/>
+      <FILE id="IzM2VH" name="CustomLookAndFeel.h" compile="0" resource="0"
+            file="Source/CustomLookAndFeel.h"/>
+      <FILE id="qC145q" name="DeckGUI.cpp" compile="1" resource="0" file="Source/DeckGUI.cpp"/>
+      <FILE id="yfx74i" name="DeckGUI.h" compile="0" resource="0" file="Source/DeckGUI.h"/>
+      <FILE id="PwheV5" name="DJAudioPlayer.cpp" compile="1" resource="0"
+            file="Source/DJAudioPlayer.cpp"/>
+      <FILE id="ap6lba" name="DJAudioPlayer.h" compile="0" resource="0" file="Source/DJAudioPlayer.h"/>
+      <FILE id="fa6FVe" name="EQManager.cpp" compile="1" resource="0" file="Source/EQManager.cpp"/>
+      <FILE id="j46Bzu" name="EQManager.h" compile="0" resource="0" file="Source/EQManager.h"/>
+      <FILE id="eKL5iJ" name="EQSettings.cpp" compile="1" resource="0" file="Source/EQSettings.cpp"/>
+      <FILE id="i09223" name="EQSettings.h" compile="0" resource="0" file="Source/EQSettings.h"/>
+      <FILE id="JMj9P5" name="HotCue.cpp" compile="1" resource="0" file="Source/HotCue.cpp"/>
+      <FILE id="dUHOrO" name="HotCue.h" compile="0" resource="0" file="Source/HotCue.h"/>
+      <FILE id="PRdzyl" name="HotCueManager.cpp" compile="1" resource="0"
+            file="Source/HotCueManager.cpp"/>
+      <FILE id="QDjqcp" name="HotCueManager.h" compile="0" resource="0" file="Source/HotCueManager.h"/>
+      <FILE id="NBuIzG" name="PlaylistComponent.cpp" compile="1" resource="0"
+            file="Source/PlaylistComponent.cpp"/>
+      <FILE id="vNu4bU" name="PlaylistComponent.h" compile="0" resource="0"
+            file="Source/PlaylistComponent.h"/>
+      <FILE id="pRyu1r" name="ThreeBandEQ.cpp" compile="1" resource="0" file="Source/ThreeBandEQ.cpp"/>
+      <FILE id="Z7mjTy" name="ThreeBandEQ.h" compile="0" resource="0" file="Source/ThreeBandEQ.h"/>
+      <FILE id="o6RUWV" name="Track.cpp" compile="1" resource="0" file="Source/Track.cpp"/>
+      <FILE id="FcdpEz" name="Track.h" compile="0" resource="0" file="Source/Track.h"/>
+      <FILE id="LRl4wn" name="EQPanel.cpp" compile="1" resource="0" file="Source/EQPanel.cpp"/>
+      <FILE id="FjCnaw" name="EQPanel.h" compile="0" resource="0" file="Source/EQPanel.h"/>
+      <FILE id="JHXr26" name="HotCuePanel.cpp" compile="1" resource="0" file="Source/HotCuePanel.cpp"/>
+      <FILE id="qFsstr" name="HotCuePanel.h" compile="0" resource="0" file="Source/HotCuePanel.h"/>
+      <FILE id="R3Q7zg" name="LibraryManager.cpp" compile="1" resource="0"
+            file="Source/LibraryManager.cpp"/>
+      <FILE id="KhiqLn" name="LibraryManager.h" compile="0" resource="0"
+            file="Source/LibraryManager.h"/>
+      <FILE id="cUtO2j" name="TransportPanel.cpp" compile="1" resource="0"
+            file="Source/TransportPanel.cpp"/>
+      <FILE id="Mfsy1r" name="TransportPanel.h" compile="0" resource="0"
+            file="Source/TransportPanel.h"/>
+      <FILE id="KY12HO" name="MainComponent.h" compile="0" resource="0" file="Source/MainComponent.h"/>
+      <FILE id="bvA3YC" name="BPMDetector.cpp" compile="1" resource="0" file="Source/BPMDetector.cpp"/>
+      <FILE id="QnEE6x" name="MainComponent.cpp" compile="1" resource="0"
+            file="Source/MainComponent.cpp"/>
+    </GROUP>
+  </MAINGROUP>
+  <MODULES>
+    <MODULE id="juce_audio_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_devices" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_formats" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_processors" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_processors_headless" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="1"/>
+    <MODULE id="juce_audio_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_core" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_dsp" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_graphics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_extra" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+  </MODULES>
+  <JUCEOPTIONS JUCE_STRICT_REFCOUNTEDPOINTER="1"/>
+  <EXPORTFORMATS>
+    <VS2026 targetFolder="Builds/VisualStudio2026">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" targetName="DJ"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="DJ"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_audio_basics" path="../../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_devices" path="../../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_formats" path="../../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors" path="../../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors_headless" path="../../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_utils" path="../../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_core" path="../../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="../../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_dsp" path="../../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="../../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="../../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="../../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_gui_extra" path="../../../../../JUCE/modules"/>
+      </MODULEPATHS>
+    </VS2026>
+  </EXPORTFORMATS>
+</JUCERPROJECT>
